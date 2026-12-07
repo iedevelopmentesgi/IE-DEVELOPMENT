@@ -1,0 +1,10 @@
+* [33mbe21e2d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Configure GitHub Pages deployment
+[31m|[m * [33mc938976[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Delete package.json
+[31m|[m * [33m3c9f292[m Delete package-lock.json
+[31m|[m * [33m92d40f6[m Delete index.html
+[31m|[m * [33mc19a6c6[m Delete README.md
+[31m|[m * [33mc919ac6[m Delete .oxlintrc.json
+[31m|[m * [33mdd1118a[m Delete vite.config.js
+[31m|[m * [33m8b5b3c0[m Delete .gitignore
+[31m|[m * [33m5ca8beb[m Delete src directory
+[31m|[m * [33mad05eb8[m Delete .github/workflows directory
