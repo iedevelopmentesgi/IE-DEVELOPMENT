@@ -3,6 +3,9 @@ import { useState } from "react";
 import { ArrowUpRight, Building2 } from "lucide-react";
 import "./App.css";
 
+const assetUrl = (filename) =>
+  `${import.meta.env.BASE_URL}image/${filename}`;
+
 const applications = [
   {
     number: "01",
@@ -10,7 +13,7 @@ const applications = [
     description:
       "Monitor NPI Critical Path, Process & Quality, Material Readiness, PPIC Status, dan IE Pack.",
     category: "PRODUCT DEVELOPMENT",
-    logo: "/image/npi-logo.png",
+    logo: assetUrl("npi-logo.png"),
     url: "https://npi-workspace-worker.npi-dashboard.workers.dev/",
   },
   {
@@ -19,7 +22,7 @@ const applications = [
     description:
       "Kelola data mesin, pantau lokasi mesin, dan lakukan monitoring perpindahan mesin.",
     category: "MACHINE MANAGEMENT",
-    logo: "/image/machine-logo.png",
+    logo: assetUrl("machine-logo.png"),
     url: "https://machine-tracking-system.mekanik-esgi.workers.dev/login",
   },
 ];
@@ -47,19 +50,29 @@ function App() {
   const [hasIndustrialLogo, setHasIndustrialLogo] = useState(true);
 
   return (
-    <div className="workspace">
+    <div
+      className="workspace"
+      style={{
+        "--workspace-background": `url("${assetUrl("workspace-bg.png")}")`,
+      }}
+    >
       <main className="main-content">
         <section className="hero">
 
           {/* BAGIAN KIRI */}
           <div className="hero-left">
-            <div className="hero-image">
+            <div
+              className="hero-image"
+              style={{
+                "--industrial-card-background": `url("${assetUrl("industrial-card.png")}")`,
+              }}
+            >
               <div className="image-overlay" />
 
               <div className="factory-placeholder">
                 {hasIndustrialLogo ? (
                   <img
-                    src="/image/industrial-logo.png"
+                    src={assetUrl("industrial-logo.png")}
                     alt="Industrial Engineering logo"
                     onError={() => setHasIndustrialLogo(false)}
                   />
