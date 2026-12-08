@@ -30,7 +30,7 @@ const applications = [
     title: "Change Over Dashboard",
     description:
       "Pantau dan kelola aktivitas change over secara terintegrasi.",
-    category: "CHANGEOVER MANAGEMENT",
+    category: "CHANGOVER MANAGEMENT",
     logo: assetUrl("change-over-dashboard.png"),
     url: "https://change-over-dashboard.pages.dev",
   },
