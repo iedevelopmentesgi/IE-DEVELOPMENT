@@ -9,7 +9,7 @@ const assetUrl = (filename) =>
 const applications = [
   {
     number: "01",
-    title: "NPI Workspace",
+    title: "NPI Dashboard",
     description:
       "Monitor NPI Critical Path, Process & Quality, Material Readiness, PPIC Status, dan IE Pack.",
     category: "PRODUCT DEVELOPMENT",
@@ -24,6 +24,15 @@ const applications = [
     category: "MACHINE MANAGEMENT",
     logo: assetUrl("machine-logo.png"),
     url: "https://machine-tracking-system.mekanik-esgi.workers.dev/login",
+  },
+  {
+    number: "03",
+    title: "Change Over Dashboard",
+    description:
+      "Pantau dan kelola aktivitas change over secara terintegrasi.",
+    category: "CHANGEOVER MANAGEMENT",
+    logo: assetUrl("change-over-dashboard.png"),
+    url: "https://change-over-dashboard.pages.dev",
   },
 ];
 
